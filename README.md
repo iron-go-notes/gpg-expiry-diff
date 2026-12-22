@@ -1,0 +1,1 @@
+Loads key expiry records from SQLite and prints a unified diff against the current key list. Use -n for a dry run.
